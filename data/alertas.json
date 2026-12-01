@@ -1,20 +1,4 @@
 {
-  "2026-11-26": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
-  "2026-11-27": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-11-29": {
     "praiao": false,
     "praia": false,
@@ -30,5 +14,32 @@
     "praias": [],
     "ids": [],
     "temp": null
+  },
+  "2026-12-02": {
+    "praiao": false,
+    "praia": true,
+    "tipo": "nuvens",
+    "praias": [
+      "Grumari",
+      "Icaraí",
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador",
+      "Leme",
+      "Praia Vermelha"
+    ],
+    "ids": [
+      "grumari",
+      "icarai",
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador",
+      "leme",
+      "vermelha"
+    ],
+    "temp": 34,
+    "vespera": true
   }
 }
