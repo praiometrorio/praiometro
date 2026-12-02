@@ -41,5 +41,13 @@
     ],
     "temp": 34,
     "vespera": true
+  },
+  "2026-12-03": {
+    "praiao": false,
+    "praia": false,
+    "tipo": null,
+    "praias": [],
+    "ids": [],
+    "temp": null
   }
 }
