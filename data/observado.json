@@ -1,164 +1,186 @@
 {
  "_comoFunciona": "Observação real dos aeroportos (METAR). nuvens = quanto a nuvem tapa o sol (0-100); chuva = true se estava chovendo; v/raj = vento e rajada medidos (km/h), vd = direção (graus); ultimo = observação mais nova de cada aeroporto.",
- "atualizadoEm": "2026-12-04T04:13",
+ "atualizadoEm": "2026-12-04T13:53",
  "estacoes": {
-  "SBGL": {
-   "2026-12-04T04": {
-    "nuvens": 100,
-    "total": 100,
+  "SBJR": {
+   "2026-12-04T13": {
+    "nuvens": 90,
+    "total": 90,
     "chuva": false,
-    "temp": 20,
-    "v": 7,
-    "raj": null,
-    "vd": 350,
-    "alto": false,
-    "baseMin": 800
-   },
-   "2026-12-04T03": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": false,
-    "temp": 20,
-    "v": 7,
-    "raj": null,
-    "vd": 360,
-    "alto": false,
-    "baseMin": 800
-   },
-   "2026-12-04T02": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": false,
-    "temp": 20,
+    "temp": 26,
     "v": 9,
     "raj": null,
-    "vd": 10,
+    "vd": 90,
     "alto": false,
-    "baseMin": 800
+    "baseMin": 2000
    },
-   "2026-12-04T01": {
-    "nuvens": 100,
-    "total": 100,
+   "2026-12-04T12": {
+    "nuvens": 90,
+    "total": 90,
     "chuva": false,
-    "temp": 21,
-    "v": 7,
-    "raj": null,
-    "vd": 80,
-    "alto": false,
-    "baseMin": 800
-   },
-   "2026-12-04T00": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 20,
-    "v": 7,
-    "raj": null,
-    "vd": 360,
-    "alto": false,
-    "baseMin": 1200
-   },
-   "2026-12-03T23": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": false,
-    "temp": 21,
+    "temp": 26,
     "v": 6,
     "raj": null,
-    "vd": 350,
+    "vd": 70,
     "alto": false,
-    "baseMin": 1900
+    "baseMin": 2500
    },
-   "2026-12-03T22": {
-    "nuvens": 100,
-    "total": 100,
+   "2026-12-04T11": {
+    "nuvens": 92,
+    "total": 92,
     "chuva": false,
-    "temp": 22,
-    "v": 7,
+    "temp": 26,
+    "v": 11,
     "raj": null,
-    "vd": 340,
-    "alto": false,
-    "baseMin": 1900
-   },
-   "2026-12-03T21": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": false,
-    "temp": 21,
-    "v": 7,
-    "raj": null,
-    "vd": 330,
+    "vd": 120,
     "alto": false,
     "baseMin": 1500
    },
-   "2026-12-03T20": {
+   "2026-12-04T10": {
+    "nuvens": 92,
+    "total": 92,
+    "chuva": false,
+    "temp": 25,
+    "v": 7,
+    "raj": null,
+    "vd": 180,
+    "alto": false,
+    "baseMin": 1500
+   },
+   "2026-12-04T09": {
+    "nuvens": 92,
+    "total": 92,
+    "chuva": false,
+    "temp": 25,
+    "v": 6,
+    "raj": null,
+    "vd": 200,
+    "alto": false,
+    "baseMin": 1500
+   },
+   "2026-12-04T08": {
+    "nuvens": 86,
+    "total": 86,
+    "chuva": false,
+    "temp": 25,
+    "v": 2,
+    "raj": null,
+    "vd": 290,
+    "alto": false,
+    "baseMin": 1500
+   },
+   "2026-12-04T07": {
+    "nuvens": 81,
+    "total": 81,
+    "chuva": false,
+    "temp": 23,
+    "v": null,
+    "raj": null,
+    "vd": null,
+    "alto": false,
+    "baseMin": 1500
+   }
+  },
+  "SBRJ": {
+   "2026-12-04T13": {
     "nuvens": 100,
     "total": 100,
     "chuva": false,
-    "temp": 21,
-    "v": 17,
+    "temp": 24,
+    "v": 11,
     "raj": null,
-    "vd": 350,
+    "vd": 170,
     "alto": false,
-    "baseMin": 600
+    "baseMin": 2500
    },
-   "2026-12-03T19": {
-    "nuvens": 90,
-    "total": 90,
-    "chuva": true,
-    "temp": 21,
+   "2026-12-04T12": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 24,
     "v": 9,
     "raj": null,
-    "vd": 330,
+    "vd": 70,
     "alto": false,
-    "baseMin": 1500
+    "baseMin": 2500
    },
-   "2026-12-03T18": {
+   "2026-12-04T11": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 24,
+    "v": 15,
+    "raj": null,
+    "vd": 150,
+    "alto": false,
+    "baseMin": 2500
+   },
+   "2026-12-04T10": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 23,
+    "v": 15,
+    "raj": null,
+    "vd": 170,
+    "alto": false,
+    "baseMin": 1000
+   },
+   "2026-12-04T09": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 23,
+    "v": 9,
+    "raj": null,
+    "vd": 150,
+    "alto": false,
+    "baseMin": 2000
+   },
+   "2026-12-04T08": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 23,
+    "v": 6,
+    "raj": null,
+    "vd": 150,
+    "alto": false,
+    "baseMin": 2000
+   },
+   "2026-12-04T07": {
     "nuvens": 90,
     "total": 90,
-    "chuva": true,
-    "temp": 21,
+    "chuva": false,
+    "temp": 23,
     "v": 4,
     "raj": null,
     "vd": null,
     "alto": false,
-    "baseMin": 600
+    "baseMin": 2000
    },
-   "2026-12-03T17": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 22,
-    "v": 9,
-    "raj": null,
-    "vd": 160,
-    "alto": false,
-    "baseMin": 600
-   },
-   "2026-12-03T16": {
-    "nuvens": 90,
-    "total": 90,
-    "chuva": true,
-    "temp": 23,
-    "v": 7,
-    "raj": null,
-    "vd": 260,
-    "alto": false,
-    "baseMin": 600
-   },
-   "2026-12-03T15": {
-    "nuvens": 90,
-    "total": 90,
+   "2026-12-04T06": {
+    "nuvens": 81,
+    "total": 81,
     "chuva": false,
-    "temp": 23,
-    "v": 11,
+    "temp": 22,
+    "v": 4,
     "raj": null,
-    "vd": 230,
+    "vd": 210,
     "alto": false,
-    "baseMin": 600
-   }
-  },
-  "SBRJ": {
+    "baseMin": 2000
+   },
+   "2026-12-04T05": {
+    "nuvens": 81,
+    "total": 81,
+    "chuva": false,
+    "temp": 22,
+    "v": 0,
+    "raj": null,
+    "vd": 0,
+    "alto": false,
+    "baseMin": 1500
+   },
    "2026-12-04T04": {
     "nuvens": 86,
     "total": 86,
@@ -213,208 +235,186 @@
     "vd": 330,
     "alto": false,
     "baseMin": 800
-   },
-   "2026-12-03T23": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 21,
-    "v": 4,
-    "raj": null,
-    "vd": 330,
-    "alto": false,
-    "baseMin": 1000
-   },
-   "2026-12-03T22": {
+   }
+  },
+  "SBGL": {
+   "2026-12-04T13": {
     "nuvens": 100,
     "total": 100,
     "chuva": false,
+    "temp": 24,
+    "v": 9,
+    "raj": null,
+    "vd": 120,
+    "alto": false,
+    "baseMin": 1800
+   },
+   "2026-12-04T12": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": true,
     "temp": 22,
     "v": 9,
     "raj": null,
-    "vd": 310,
+    "vd": 100,
     "alto": false,
-    "baseMin": 1200
+    "baseMin": 1800
    },
-   "2026-12-03T21": {
+   "2026-12-04T11": {
     "nuvens": 100,
     "total": 100,
-    "chuva": false,
-    "temp": 22,
-    "v": 15,
-    "raj": null,
-    "vd": 320,
-    "alto": false,
-    "baseMin": 700
-   },
-   "2026-12-03T20": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": false,
+    "chuva": true,
     "temp": 22,
     "v": 13,
     "raj": null,
-    "vd": 320,
+    "vd": 160,
     "alto": false,
-    "baseMin": 1600
+    "baseMin": 1800
    },
-   "2026-12-03T19": {
+   "2026-12-04T10": {
     "nuvens": 100,
     "total": 100,
-    "chuva": true,
+    "chuva": false,
     "temp": 23,
     "v": 11,
     "raj": null,
-    "vd": 220,
+    "vd": 60,
     "alto": false,
-    "baseMin": 1500
+    "baseMin": 900
    },
-   "2026-12-03T18": {
+   "2026-12-04T09": {
     "nuvens": 100,
     "total": 100,
-    "chuva": true,
-    "temp": 21,
-    "v": 15,
+    "chuva": false,
+    "temp": 23,
+    "v": 7,
     "raj": null,
-    "vd": 190,
+    "vd": 30,
     "alto": false,
-    "baseMin": 600
+    "baseMin": 800
    },
-   "2026-12-03T17": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 20,
-    "v": 24,
-    "raj": null,
-    "vd": 160,
-    "alto": false,
-    "baseMin": 400
-   },
-   "2026-12-03T16": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 22,
-    "v": 17,
-    "raj": null,
-    "vd": 180,
-    "alto": false,
-    "baseMin": 400
-   },
-   "2026-12-03T15": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 22,
-    "v": 24,
-    "raj": null,
-    "vd": 200,
-    "alto": false,
-    "baseMin": 500
-   }
-  },
-  "SBJR": {
-   "2026-12-03T21": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 21,
-    "v": 6,
-    "raj": null,
-    "vd": 230,
-    "alto": false,
-    "baseMin": 500
-   },
-   "2026-12-03T20": {
+   "2026-12-04T08": {
     "nuvens": 100,
     "total": 100,
     "chuva": false,
     "temp": 22,
-    "v": 2,
-    "raj": null,
-    "vd": 350,
-    "alto": false,
-    "baseMin": 1500
-   },
-   "2026-12-03T19": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 22,
-    "v": 2,
-    "raj": null,
-    "vd": 300,
-    "alto": false,
-    "baseMin": 1500
-   },
-   "2026-12-03T18": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 21,
-    "v": 4,
-    "raj": null,
-    "vd": 230,
-    "alto": false,
-    "baseMin": 800
-   },
-   "2026-12-03T17": {
-    "nuvens": 100,
-    "total": 100,
-    "chuva": true,
-    "temp": 21,
     "v": 6,
     "raj": null,
     "vd": 30,
     "alto": false,
-    "baseMin": 500
+    "baseMin": 1100
    },
-   "2026-12-03T16": {
+   "2026-12-04T07": {
     "nuvens": 100,
     "total": 100,
-    "chuva": true,
+    "chuva": false,
     "temp": 22,
-    "v": 15,
+    "v": 4,
     "raj": null,
-    "vd": 190,
+    "vd": 350,
     "alto": false,
-    "baseMin": 400
+    "baseMin": 1100
    },
-   "2026-12-03T15": {
+   "2026-12-04T06": {
     "nuvens": 100,
     "total": 100,
-    "chuva": true,
-    "temp": 22,
+    "chuva": false,
+    "temp": 21,
+    "v": 4,
+    "raj": null,
+    "vd": 360,
+    "alto": false,
+    "baseMin": 1100
+   },
+   "2026-12-04T05": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 21,
+    "v": 0,
+    "raj": null,
+    "vd": 0,
+    "alto": false,
+    "baseMin": 1700
+   },
+   "2026-12-04T04": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 20,
+    "v": 7,
+    "raj": null,
+    "vd": 350,
+    "alto": false,
+    "baseMin": 800
+   },
+   "2026-12-04T03": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 20,
+    "v": 7,
+    "raj": null,
+    "vd": 360,
+    "alto": false,
+    "baseMin": 800
+   },
+   "2026-12-04T02": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 20,
     "v": 9,
     "raj": null,
-    "vd": 220,
+    "vd": 10,
     "alto": false,
-    "baseMin": 500
+    "baseMin": 800
+   },
+   "2026-12-04T01": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": false,
+    "temp": 21,
+    "v": 7,
+    "raj": null,
+    "vd": 80,
+    "alto": false,
+    "baseMin": 800
+   },
+   "2026-12-04T00": {
+    "nuvens": 100,
+    "total": 100,
+    "chuva": true,
+    "temp": 20,
+    "v": 7,
+    "raj": null,
+    "vd": 360,
+    "alto": false,
+    "baseMin": 1200
    }
   }
  },
  "ultimo": {
-  "SBGL": {
-   "ts": 1796367600,
-   "em": "2026-12-04T04:00",
-   "v": 7,
+  "SBJR": {
+   "ts": 1796400000,
+   "em": "2026-12-04T13:00",
+   "v": 9,
    "raj": null,
-   "vd": 350
+   "vd": 90
   },
   "SBRJ": {
-   "ts": 1796367600,
-   "em": "2026-12-04T04:00",
-   "v": 6,
+   "ts": 1796400000,
+   "em": "2026-12-04T13:00",
+   "v": 11,
    "raj": null,
-   "vd": 320
+   "vd": 170
   },
-  "SBJR": {
-   "ts": 1796342400,
-   "em": "2026-12-03T21:00",
-   "v": 6,
+  "SBGL": {
+   "ts": 1796400000,
+   "em": "2026-12-04T13:00",
+   "v": 9,
    "raj": null,
-   "vd": 230
+   "vd": 120
   }
  }
 }
