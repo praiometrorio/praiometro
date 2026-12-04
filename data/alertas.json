@@ -1,12 +1,4 @@
 {
-  "2026-11-30": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-12-02": {
     "praiao": false,
     "praia": true,
@@ -43,6 +35,14 @@
     "temp": null
   },
   "2026-12-04": {
+    "praiao": false,
+    "praia": false,
+    "tipo": null,
+    "praias": [],
+    "ids": [],
+    "temp": null
+  },
+  "2026-12-05": {
     "praiao": false,
     "praia": false,
     "tipo": null,
