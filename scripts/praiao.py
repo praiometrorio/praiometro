@@ -372,6 +372,11 @@ def main():
     if teste:
         enviar("☀️ Teste do Praiômetro", "Se você recebeu isso, o alerta de praião está funcionando!", f"teste-{datetime.datetime.now(datetime.timezone.utc):%Y%m%d%H%M}")
         return
+    # 08/12/2026: rodada agendada que o GitHub atrasou demais não manda nada (evita aviso de madrugada e aviso do dia errado)
+    agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (17 <= agora.hour <= 22):
+        print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer.")
+        return
     caminho = "data/alertas.json"
     try: estado = json.load(open(caminho, encoding="utf-8"))
     except Exception: estado = {}

@@ -4,7 +4,13 @@ name: Alerta de praião
 
 on:
   schedule:
-    - cron: "41 21 * * *"     # todo dia, 18h41 em Brasília (o GitHub às vezes atrasa uns minutos)
+    # 08/12/2026: o GitHub chegou a atrasar o agendamento em até 10 horas (a rodada de 07/12 só rodou às 4h17 de 08/12,
+    # e o praião de 08/12 ficou sem aviso). Agora roda 4 vezes por noite; o robô só manda uma vez (registro em data/alertas.json)
+    # e não manda nada fora das 17h às 22h59 de Brasília.
+    - cron: "41 21 * * *"     # 18h41 em Brasília
+    - cron: "41 22 * * *"     # 19h41
+    - cron: "41 23 * * *"     # 20h41
+    - cron: "41 0 * * *"      # 21h41
   workflow_dispatch:
     inputs:
       teste:
