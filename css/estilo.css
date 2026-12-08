@@ -418,6 +418,7 @@ div.posto{z-index:2}
 .pico-ventos .sv i{font-style:normal;color:var(--muted)}
 .sv.terral .seta,.sv.terral small{color:#14834F;fill:#14834F}.sv.lateral .seta,.sv.lateral small{color:#9A7400}.sv.lateral-ruim .seta,.sv.lateral-ruim small{color:#B4561A}.sv.maral .seta,.sv.maral small{color:#C0392B}
 .pico-leg{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted);align-items:center}
+.pico-leg+.pico-leg{margin-top:6px}.pico-leg b{font-weight:700}
 .pico-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .pico-leg i.terral{background:#14834F}.pico-leg i.lateral{background:#9A7400}.pico-leg i.maral{background:#C0392B}
 .sw-l{display:flex;gap:10px;align-items:center}

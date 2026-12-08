@@ -287,6 +287,7 @@
     ["vento aumentando lá pelas", "wind picking up around", "el viento aumenta hacia las", "le vent forcit vers"],
     ["Sem dado do vento", "No wind data", "Sin datos de viento", "Pas de donnée de vent"],
     ["Fraco", "Light", "Suave", "Faible"], ["Terral", "Offshore", "Terral", "Offshore"], ["Maral", "Onshore", "Marero", "Onshore"], ["Lateral", "Cross-shore", "Lateral", "Side-shore"],
+    ["Vento:", "Wind:", "Viento:", "Vent :"], ["Período:", "Period:", "Período:", "Période :"], ["12 s ou mais (longo)", "12 s or more (long)", "12 s o más (largo)", "12 s ou plus (longue)"],
     // ---- mar e ondas
     ["Mar liso", "Flat sea", "Mar plano", "Mer plate"], ["Piscininha", "Like a pool", "Piscinita", "Comme une piscine"], ["piscininha", "like a pool", "piscinita", "comme une piscine"],
     ["Calminho", "Calm", "Calmito", "Calme"], ["calminho", "calm", "calmito", "calme"], ["Marolinha", "Small waves", "Olitas", "Petites vagues"],

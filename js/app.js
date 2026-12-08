@@ -3103,7 +3103,7 @@
     $("#surfeLista").innerHTML = `${navF}<div class="pico">
       <button class="surf-favoritar" id="favSurfeBtn" aria-pressed="${ehFavSurfe(id)}">${ehFavSurfe(id) ? IC.estrelaCheia : IC.estrela}<span>${ehFavSurfe(id) ? "Pico favorito" : "Favoritar pico"}</span></button>
       ${tabela}
-      <div class="pico-leg"><span><i class="terral"></i>Terral</span><span><i class="lateral"></i>Lateral</span><span><i class="maral"></i>Maral</span><span><i style="background:#0B6FA8"></i>Período longo</span></div>
+      <div class="pico-leg"><b>Vento:</b><span><i class="terral"></i>Terral</span><span><i class="lateral"></i>Lateral</span><span><i class="maral"></i>Maral</span></div><div class="pico-leg"><b>Período:</b><span><i style="background:#D6EEF7"></i>7–8 s</span><span><i style="background:#7CC4E3"></i>9–11 s</span><span><i style="background:#0B6FA8"></i>12 s ou mais (longo)</span></div>
       ${mares || x.mareDia ? `<h3>Maré</h3>${graficoMareSurfe(x) || `<p class="pico-mare">${mares}</p>`}` : ""}
       ${x.agua != null ? `<p class="pico-dados"><span>Água <b>${fmt1(x.agua)} °C</b></span></p>` : ""}
       <button class="pico-abrir" data-id="${p.id}">Ver previsão completa da praia ›</button>
