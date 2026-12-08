@@ -7678,6 +7678,10 @@
      "06": {
       "nuvens": 81,
       "est": "nublado"
+     },
+     "19": {
+      "nuvens": 81,
+      "est": "nublado"
      }
     },
     "previstoAs": "18:43"
@@ -7803,27 +7807,41 @@
      "07": {
       "nuvens": 81,
       "est": "nublado"
+     },
+     "19": {
+      "nuvens": 90,
+      "est": "nublado"
      }
     },
     "previstoAs": "18:43"
+   }
+  },
+  "2026-12-08": {
+   "SBRJ": {
+    "previsto": null,
+    "visto": {}
+   },
+   "SBJR": {
+    "previsto": null,
+    "visto": {}
    }
   }
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 132,
+   "horas": 124,
    "acertoExato": 77,
-   "acertoSolOuNao": 95,
-   "viesNuvens": 1,
+   "acertoSolOuNao": 98,
+   "viesNuvens": 0,
    "leitura": "sem viés claro"
   },
   "ultimos30dias": {
-   "horas": 716,
+   "horas": 691,
    "acertoExato": 55,
-   "acertoSolOuNao": 75,
+   "acertoSolOuNao": 74,
    "viesNuvens": 4,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-07T18:43"
+ "atualizadoEm": "2026-12-08T04:34"
 }
