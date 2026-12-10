@@ -346,6 +346,8 @@ def filtros_tem(ids):
         f.append({"field": "tag", "key": f"a_{pid}", "relation": "exists"})
     return f
 
+ENVIAR_APOS = None
+
 def enviar_pessoal(titulo, texto, filtros, chave_envio, resumo):
     app, key = os.environ.get("ONESIGNAL_APP_ID"), os.environ.get("ONESIGNAL_KEY")
     print(f"→ (personalizado) {resumo}")
@@ -356,6 +358,7 @@ def enviar_pessoal(titulo, texto, filtros, chave_envio, resumo):
              "headings": {"en": titulo, "pt": titulo}, "contents": {"en": texto, "pt": texto}, "url": SITE, "idempotency_key": str(uuid.uuid5(uuid.NAMESPACE_URL, "praiometro/" + chave_envio)),
              "chrome_web_icon": SITE + "icons/icon-192.png", "firefox_icon": SITE + "icons/icon-192.png",
              "chrome_web_badge": SITE + "icons/icon-192.png"}
+    if ENVIAR_APOS: corpo["send_after"] = ENVIAR_APOS     # 10/12/2026: agendado para as 19h (se já passou, o OneSignal manda na hora)
     req = urllib.request.Request("https://api.onesignal.com/notifications?c=push", data=json.dumps(corpo).encode(),
         headers={"Content-Type": "application/json", "Authorization": "Key " + key}, method="POST")
     try:
@@ -372,11 +375,15 @@ def main():
     if teste:
         enviar("☀️ Teste do Praiômetro", "Se você recebeu isso, o alerta de praião está funcionando!", f"teste-{datetime.datetime.now(datetime.timezone.utc):%Y%m%d%H%M}")
         return
-    # 08/12/2026: rodada agendada que o GitHub atrasou demais não manda nada (evita aviso de madrugada e aviso do dia errado)
+    # 10/12/2026: o GitHub chega a atrasar o agendamento em 9 a 14 horas (a rodada das 18h41 roda na madrugada ou de manhã).
+    # Igual ao robô do treino: o robô pode rodar a qualquer hora do dia; o aviso de "amanhã" fica AGENDADO no OneSignal
+    # para as 19h de hoje (se já passou das 19h, sai na hora). Depois das 22h não manda nada (sem aviso de noite tarde).
+    global ENVIAR_APOS
     agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (17 <= agora.hour <= 22):
-        print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer.")
+    if agora.hour >= 22:
+        print(f"Já são {agora:%H:%M} em Brasília: tarde demais para avisar hoje, nada a fazer.")
         return
+    ENVIAR_APOS = f"{hoje.isoformat()} 19:00:00 GMT-0300"
     caminho = "data/alertas.json"
     try: estado = json.load(open(caminho, encoding="utf-8"))
     except Exception: estado = {}
