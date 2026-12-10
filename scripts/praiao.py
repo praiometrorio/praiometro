@@ -375,15 +375,13 @@ def main():
     if teste:
         enviar("☀️ Teste do Praiômetro", "Se você recebeu isso, o alerta de praião está funcionando!", f"teste-{datetime.datetime.now(datetime.timezone.utc):%Y%m%d%H%M}")
         return
-    # 10/12/2026: o GitHub chega a atrasar o agendamento em 9 a 14 horas (a rodada das 18h41 roda na madrugada ou de manhã).
-    # Igual ao robô do treino: o robô pode rodar a qualquer hora do dia; o aviso de "amanhã" fica AGENDADO no OneSignal
-    # para as 19h de hoje (se já passou das 19h, sai na hora). Depois das 22h não manda nada (sem aviso de noite tarde).
-    global ENVIAR_APOS
+    # 10/12/2026: a decisão usa a previsão da hora em que o aviso sai (pedido do Antônio). Quem dispara o robô às 18h41 em
+    # ponto é um despertador de fora (cron-job.org), porque o agendamento do GitHub atrasa até 14 horas. As rodadas agendadas
+    # do GitHub ficam de reserva e só valem entre 17h e 22h59; fora disso não fazem nada.
     agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
-    if agora.hour >= 22:
-        print(f"Já são {agora:%H:%M} em Brasília: tarde demais para avisar hoje, nada a fazer.")
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (17 <= agora.hour <= 22):
+        print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer.")
         return
-    ENVIAR_APOS = f"{hoje.isoformat()} 19:00:00 GMT-0300"
     caminho = "data/alertas.json"
     try: estado = json.load(open(caminho, encoding="utf-8"))
     except Exception: estado = {}

@@ -4,13 +4,12 @@ name: Alerta de praião
 
 on:
   schedule:
-    # 10/12/2026: o GitHub atrasa o agendamento em até 14 horas. O robô pode rodar a qualquer hora antes das 22h:
-    # o aviso de "amanhã" fica agendado no OneSignal para as 19h. Várias rodadas espalhadas pelo dia garantem que uma pegue;
-    # o robô só manda uma vez (registro em data/alertas.json).
-    - cron: "41 12 * * *"     # 9h41 em Brasília
-    - cron: "41 15 * * *"     # 12h41
-    - cron: "41 18 * * *"     # 15h41
+    # Reserva: quem dispara na hora certa (18h41) é o cron-job.org pelo botão "workflow_dispatch". O agendamento do GitHub
+    # atrasa até 14 horas; estas rodadas só valem se caírem entre 17h e 22h59 em Brasília. O robô manda uma vez só.
     - cron: "41 21 * * *"     # 18h41
+    - cron: "41 22 * * *"     # 19h41
+    - cron: "41 23 * * *"     # 20h41
+    - cron: "41 0 * * *"      # 21h41
   workflow_dispatch:
     inputs:
       teste:
