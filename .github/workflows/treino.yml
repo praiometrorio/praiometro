@@ -2,7 +2,10 @@ name: Aviso do treino cedo
 
 on:
   schedule:
-    - cron: "13 22 * * *"     # todo dia, 19h13 em Brasília (as notificações saem às 20h30)
+    # Quem dispara na hora certa (20h24) é o cron-job.org pelo botão "workflow_dispatch". O agendamento do GitHub atrasa
+    # até 14 horas; estas rodadas são só reserva e valem entre 20h30 e 21h59 em Brasília.
+    - cron: "41 23 * * *"     # 20h41
+    - cron: "11 0 * * *"      # 21h11
   workflow_dispatch:
 
 jobs:
@@ -15,6 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Conferir a previsão de amanhã cedo e agendar os avisos
         env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
           ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
           ONESIGNAL_KEY: ${{ secrets.ONESIGNAL_KEY }}
         run: cd scripts && python treino.py

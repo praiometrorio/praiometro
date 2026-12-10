@@ -178,6 +178,9 @@ def conta_do_app(dias):
             nav = pw.chromium.launch()
             pg = nav.new_context(locale="pt-BR", timezone_id=FUSO, viewport={"width": 390, "height": 844}).new_page()
             pg.add_init_script("localStorage.setItem('pm-boasvindas','1');localStorage.setItem('skipgc','t');")
+            # 10/12/2026: previsão AO VIVO na hora do aviso. Bloqueia o arquivo do robô da previsão (pode ter até 3 h, e o
+            # GitHub atrasa esse robô também); sem ele, o app busca direto no Open-Meteo, como no celular sem o arquivo.
+            pg.route("**/previsao.json*", lambda r: r.abort())
             pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/", wait_until="domcontentloaded")
             pg.wait_for_function("window.pmPraiaoDetalhe && window.pmPraiaoDetalhe(1)", timeout=180000)
             out = {}
@@ -377,9 +380,9 @@ def main():
         return
     # 10/12/2026: a decisão usa a previsão da hora em que o aviso sai (pedido do Antônio). Quem dispara o robô às 18h41 em
     # ponto é um despertador de fora (cron-job.org), porque o agendamento do GitHub atrasa até 14 horas. As rodadas agendadas
-    # do GitHub ficam de reserva e só valem entre 17h e 22h59; fora disso não fazem nada.
+    # do GitHub ficam de reserva (se o despertador falhar) e só valem entre 19h e 22h59; fora disso não fazem nada.
     agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (17 <= agora.hour <= 22):
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (19 <= agora.hour <= 22):
         print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer.")
         return
     caminho = "data/alertas.json"

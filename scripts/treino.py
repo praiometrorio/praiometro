@@ -210,7 +210,13 @@ def main():
     br = datetime.timezone(datetime.timedelta(hours=-3))
     hoje = datetime.datetime.now(br).date(); amanha = hoje + datetime.timedelta(days=1)
     dia_sem = amanha.weekday() + 1                        # 1 = segunda ... 7 = domingo
-    quando = f"{hoje.isoformat()} 20:30:00 GMT-0300"      # se o robô atrasar e já passou, o OneSignal manda na hora
+    # 10/12/2026: quem dispara o robô é um despertador de fora (cron-job.org) às 20h24 em ponto: a previsão é baixada na hora
+    # (~20h24) e os avisos ficam agendados para sair todos juntos às 20h30. O agendamento do GitHub atrasa até 14 horas, então
+    # as rodadas dele são só reserva: valem entre 20h30 e 21h59 (mandam na hora); fora disso não fazem nada.
+    agora = datetime.datetime.now(br)
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (agora.hour == 21 or (agora.hour == 20 and agora.minute >= 30)):
+        print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer."); return
+    quando = f"{hoje.isoformat()} 20:30:00 GMT-0300"      # se já passou das 20h30, o OneSignal manda na hora
     tempo, mods, mar = previsao()
     inea = balneabilidade()
     for i, (pid, nome_praia, _, _) in enumerate(PRAIAS):
