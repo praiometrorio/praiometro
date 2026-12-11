@@ -1,12 +1,4 @@
 {
-  "2026-12-07": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-12-09": {
     "praiao": false,
     "praia": false,
@@ -41,5 +33,19 @@
     ],
     "temp": 32,
     "vespera": true
+  },
+  "2026-12-12": {
+    "praiao": false,
+    "praia": false,
+    "tipo": null,
+    "praias": [],
+    "ids": [],
+    "temp": null
+  },
+  "2026-12-14": {
+    "pre": true,
+    "pre_ids": [
+      "piratininga"
+    ]
   }
 }
