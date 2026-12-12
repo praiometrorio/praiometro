@@ -42,6 +42,14 @@
     "ids": [],
     "temp": null
   },
+  "2026-12-13": {
+    "praiao": false,
+    "praia": false,
+    "tipo": null,
+    "praias": [],
+    "ids": [],
+    "temp": null
+  },
   "2026-12-14": {
     "pre": true,
     "pre_ids": [
