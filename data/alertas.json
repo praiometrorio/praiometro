@@ -1,12 +1,4 @@
 {
-  "2026-12-09": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-12-11": {
     "praiao": false,
     "praia": true,
@@ -54,6 +46,31 @@
     "pre": true,
     "pre_ids": [
       "piratininga"
-    ]
+    ],
+    "praiao": true,
+    "praia": false,
+    "tipo": "maior",
+    "praias": [
+      "Reserva",
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador",
+      "Leme",
+      "Praia Vermelha",
+      "Vidigal"
+    ],
+    "ids": [
+      "reserva",
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador",
+      "leme",
+      "vermelha",
+      "vidigal"
+    ],
+    "temp": 32,
+    "vespera": true
   }
 }
