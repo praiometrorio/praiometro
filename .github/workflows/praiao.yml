@@ -17,12 +17,17 @@ on:
         type: choice
         options: ["sim", "não"]
         default: "sim"
+      onde:
+        description: "Onde rodar (github ou pc)"
+        required: false
+        default: "github"
 
 permissions:
   contents: write
 
 jobs:
   alertar:
+    if: github.event.inputs.onde != 'pc'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -51,7 +56,7 @@ jobs:
   # Se o computador estiver desligado, fica na fila; o robô não manda nada depois das 22h, então não sai aviso tarde.
   reserva-pc:
     needs: alertar
-    if: failure() && github.event.inputs.teste != 'sim'
+    if: always() && github.event.inputs.teste != 'sim' && (github.event.inputs.onde == 'pc' || needs.alertar.result == 'failure')
     runs-on: [self-hosted, Windows]
     timeout-minutes: 40
     env:
