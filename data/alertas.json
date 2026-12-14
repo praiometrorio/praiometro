@@ -72,5 +72,32 @@
     ],
     "temp": 32,
     "vespera": true
+  },
+  "2026-12-15": {
+    "praiao": false,
+    "praia": true,
+    "tipo": "todo",
+    "praias": [
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador",
+      "Leme",
+      "Recreio",
+      "Grumari",
+      "Prainha"
+    ],
+    "ids": [
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador",
+      "leme",
+      "recreio",
+      "grumari",
+      "prainha"
+    ],
+    "temp": 36,
+    "vespera": true
   }
 }
