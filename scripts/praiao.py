@@ -382,6 +382,8 @@ def main():
     # ponto é um despertador de fora (cron-job.org), porque o agendamento do GitHub atrasa até 14 horas. As rodadas agendadas
     # do GitHub ficam de reserva (se o despertador falhar) e só valem entre 19h e 22h59; fora disso não fazem nada.
     agora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3)))
+    if agora.hour >= 22 or agora.hour < 6:
+        print(f"Já são {agora:%H:%M} em Brasília: tarde demais para avisar, nada a fazer."); return
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not (19 <= agora.hour <= 22):
         print(f"Rodada agendada fora do horário ({agora:%H:%M} em Brasília): nada a fazer.")
         return
