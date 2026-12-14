@@ -160,7 +160,7 @@ def praias_boas(tempo, nuvens, data, nivel):
     boas.sort(reverse=True)
     return boas
 
-def conta_do_app(dias):
+def conta_do_app(dias, ao_vivo=True):
     """v19.5: abre o PRÓPRIO app (os arquivos deste repositório) num navegador sem tela e pergunta a ele quais praias dão
     praião / praia em cada dia. Assim o robô usa exatamente a mesma conta do céu que a pessoa vê no app (conta da luz,
     regra do cirro, 9 modelos etc.). Devolve {data: (lista_praiao, lista_praia)} no formato de praias_boas, ou None se falhar."""
@@ -180,7 +180,7 @@ def conta_do_app(dias):
             pg.add_init_script("localStorage.setItem('pm-boasvindas','1');localStorage.setItem('skipgc','t');")
             # 10/12/2026: previsão AO VIVO na hora do aviso. Bloqueia o arquivo do robô da previsão (pode ter até 3 h, e o
             # GitHub atrasa esse robô também); sem ele, o app busca direto no Open-Meteo, como no celular sem o arquivo.
-            pg.route("**/previsao.json*", lambda r: r.abort())
+            if ao_vivo: pg.route("**/previsao.json*", lambda r: r.abort())
             pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/", wait_until="domcontentloaded")
             pg.wait_for_function("window.pmPraiaoDetalhe && window.pmPraiaoDetalhe(1)", timeout=180000)
             out = {}
@@ -391,7 +391,13 @@ def main():
     estado = {k: v for k, v in estado.items() if k >= (hoje - datetime.timedelta(days=3)).isoformat()}   # limpa os velhos
     mudou = False
     # v19.5: a decisão vem da conta do app; a conta em Python só fica de reserva se o navegador falhar
-    app = conta_do_app([1, 3]) or {}
+    app = conta_do_app([1, 3])
+    if not app:
+        # 14/12/2026: o Open-Meteo recusou o robô (erro 429, "muitos pedidos": o GitHub divide o endereço de internet com
+        # muita gente). Plano B: o app usa o arquivo de previsão do robô (de até 3 h) em vez de pedir ao vivo.
+        print("Previsão ao vivo falhou; tentando com o arquivo de previsão do robô.")
+        app = conta_do_app([1, 3], ao_vivo=False)
+    app = app or {}
     reserva = {}
     def boas_de(data, nivel):
         if data in app: return app[data][0 if nivel == "praiao" else 1]
