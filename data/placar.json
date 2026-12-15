@@ -9319,23 +9319,33 @@
     },
     "previstoAs": "20:42"
    }
+  },
+  "2026-12-15": {
+   "SBRJ": {
+    "previsto": null,
+    "visto": {}
+   },
+   "SBJR": {
+    "previsto": null,
+    "visto": {}
+   }
   }
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 169,
-   "acertoExato": 49,
-   "acertoSolOuNao": 74,
-   "viesNuvens": -7,
-   "leitura": "sem viés claro"
+   "horas": 142,
+   "acertoExato": 42,
+   "acertoSolOuNao": 69,
+   "viesNuvens": -9,
+   "leitura": "previsão otimista (menos nuvem que o real)"
   },
   "ultimos30dias": {
-   "horas": 705,
-   "acertoExato": 52,
-   "acertoSolOuNao": 72,
-   "viesNuvens": 1,
+   "horas": 678,
+   "acertoExato": 54,
+   "acertoSolOuNao": 74,
+   "viesNuvens": 2,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-13T20:42"
+ "atualizadoEm": "2026-12-15T01:56"
 }
