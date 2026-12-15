@@ -1,31 +1,4 @@
 {
-  "2026-12-11": {
-    "praiao": false,
-    "praia": true,
-    "tipo": "manha",
-    "praias": [
-      "Prainha",
-      "Recreio",
-      "Grumari",
-      "Reserva",
-      "São Conrado",
-      "Itacoatiara",
-      "Piratininga",
-      "Camboinhas e Itaipu"
-    ],
-    "ids": [
-      "prainha",
-      "recreio",
-      "grumari",
-      "reserva",
-      "saoconrado",
-      "itacoatiara",
-      "piratininga",
-      "itaipu"
-    ],
-    "temp": 32,
-    "vespera": true
-  },
   "2026-12-12": {
     "praiao": false,
     "praia": false,
@@ -99,5 +72,13 @@
     ],
     "temp": 36,
     "vespera": true
+  },
+  "2026-12-16": {
+    "praiao": false,
+    "praia": false,
+    "tipo": null,
+    "praias": [],
+    "ids": [],
+    "temp": null
   }
 }
