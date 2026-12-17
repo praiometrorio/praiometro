@@ -1,12 +1,4 @@
 {
-  "2026-12-13": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-12-14": {
     "pre": true,
     "pre_ids": [
@@ -80,5 +72,18 @@
     "praias": [],
     "ids": [],
     "temp": null
+  },
+  "2026-12-18": {
+    "praiao": false,
+    "praia": false,
+    "tipo": "nuvens",
+    "praias": [
+      "Joatinga"
+    ],
+    "ids": [
+      "joatinga"
+    ],
+    "temp": 29,
+    "vespera": true
   }
 }
