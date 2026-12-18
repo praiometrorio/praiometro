@@ -1,35 +1,4 @@
 {
-  "2026-12-14": {
-    "pre": true,
-    "pre_ids": [
-      "piratininga"
-    ],
-    "praiao": true,
-    "praia": false,
-    "tipo": "maior",
-    "praias": [
-      "Reserva",
-      "Ipanema",
-      "Copacabana",
-      "Leblon",
-      "Arpoador",
-      "Leme",
-      "Praia Vermelha",
-      "Vidigal"
-    ],
-    "ids": [
-      "reserva",
-      "ipanema",
-      "copacabana",
-      "leblon",
-      "arpoador",
-      "leme",
-      "vermelha",
-      "vidigal"
-    ],
-    "temp": 32,
-    "vespera": true
-  },
   "2026-12-15": {
     "praiao": false,
     "praia": true,
@@ -85,5 +54,45 @@
     ],
     "temp": 29,
     "vespera": true
+  },
+  "2026-12-19": {
+    "praiao": false,
+    "praia": true,
+    "tipo": "nuvens",
+    "praias": [
+      "Itacoatiara",
+      "Piratininga",
+      "Camboinhas e Itaipu",
+      "Icaraí",
+      "Flamengo",
+      "Botafogo",
+      "Ipanema",
+      "Copacabana"
+    ],
+    "ids": [
+      "itacoatiara",
+      "piratininga",
+      "itaipu",
+      "icarai",
+      "flamengo",
+      "botafogo",
+      "ipanema",
+      "copacabana"
+    ],
+    "temp": 33,
+    "vespera": true
+  },
+  "2026-12-21": {
+    "pre": true,
+    "pre_ids": [
+      "leblon",
+      "barra",
+      "recreio",
+      "grumari",
+      "prainha",
+      "reserva",
+      "joatinga",
+      "vidigal"
+    ]
   }
 }
