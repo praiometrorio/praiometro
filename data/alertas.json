@@ -1,12 +1,4 @@
 {
-  "2026-12-17": {
-    "praiao": false,
-    "praia": false,
-    "tipo": null,
-    "praias": [],
-    "ids": [],
-    "temp": null
-  },
   "2026-12-18": {
     "praiao": false,
     "praia": false,
@@ -135,7 +127,32 @@
       "flamengo",
       "botafogo",
       "icarai"
-    ]
+    ],
+    "praiao": true,
+    "praia": false,
+    "tipo": "todo",
+    "praias": [
+      "Prainha",
+      "Reserva",
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador",
+      "Leme",
+      "Praia Vermelha"
+    ],
+    "ids": [
+      "prainha",
+      "reserva",
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador",
+      "leme",
+      "vermelha"
+    ],
+    "temp": 34,
+    "vespera": true
   },
   "2026-12-23": {
     "pre": true,
@@ -147,6 +164,32 @@
       "arpoador",
       "leme",
       "saoconrado",
+      "vermelha",
+      "itacoatiara",
+      "piratininga",
+      "itaipu",
+      "joatinga",
+      "vidigal",
+      "diabo",
+      "flamengo",
+      "botafogo",
+      "icarai"
+    ]
+  },
+  "2026-12-24": {
+    "pre": true,
+    "pre_ids": [
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "barra",
+      "arpoador",
+      "leme",
+      "recreio",
+      "grumari",
+      "prainha",
+      "saoconrado",
+      "reserva",
       "vermelha",
       "itacoatiara",
       "piratininga",
