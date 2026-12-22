@@ -1,17 +1,4 @@
 {
-  "2026-12-18": {
-    "praiao": false,
-    "praia": false,
-    "tipo": "nuvens",
-    "praias": [
-      "Joatinga"
-    ],
-    "ids": [
-      "joatinga"
-    ],
-    "temp": 29,
-    "vespera": true
-  },
   "2026-12-19": {
     "praiao": false,
     "praia": true,
@@ -174,9 +161,60 @@
       "flamengo",
       "botafogo",
       "icarai"
-    ]
+    ],
+    "praiao": true,
+    "praia": false,
+    "tipo": "todo",
+    "praias": [
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador",
+      "Leme",
+      "Praia Vermelha",
+      "Piratininga",
+      "Vidigal"
+    ],
+    "ids": [
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador",
+      "leme",
+      "vermelha",
+      "piratininga",
+      "vidigal"
+    ],
+    "temp": 38,
+    "vespera": true
   },
   "2026-12-24": {
+    "pre": true,
+    "pre_ids": [
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "barra",
+      "arpoador",
+      "leme",
+      "recreio",
+      "grumari",
+      "prainha",
+      "saoconrado",
+      "reserva",
+      "vermelha",
+      "itacoatiara",
+      "piratininga",
+      "itaipu",
+      "joatinga",
+      "vidigal",
+      "diabo",
+      "flamengo",
+      "botafogo",
+      "icarai"
+    ]
+  },
+  "2026-12-25": {
     "pre": true,
     "pre_ids": [
       "ipanema",
