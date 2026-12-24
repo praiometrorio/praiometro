@@ -1,104 +1,104 @@
 {
  "_comoFunciona": "Gerado automaticamente a partir dos 'Dados Brutos - Balneabilidade' do INEA (enterococos). nota = 0 a 10 pelas últimas 10 análises de cada ponto (as mais recentes pesam mais). propria = regra CONAMA 274 nas últimas 5 análises: true se todos os pontos estão próprios, false se nenhum, null se parte.",
  "fonte": "https://www.inea.rj.gov.br/ar-agua-e-solo/balneabilidade-das-praias/",
- "atualizadoEm": "2026-12-14",
+ "atualizadoEm": "2026-12-24",
  "praias": {
   "flamengo": {
    "ok": 0,
    "total": 2,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "botafogo": {
    "ok": 0,
    "total": 2,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "vermelha": {
    "ok": 1,
    "total": 1,
    "propria": true,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "leme": {
    "ok": 1,
    "total": 1,
    "propria": true,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "copacabana": {
-   "ok": 0,
+   "ok": 3,
    "total": 4,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": null,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "arpoador": {
-   "ok": 0,
+   "ok": 1,
    "total": 1,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "ipanema": {
    "ok": 0,
    "total": 3,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "leblon": {
    "ok": 0,
    "total": 3,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "saoconrado": {
    "ok": 0,
    "total": 3,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "barra": {
    "ok": 1,
    "total": 3,
    "propria": null,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "reserva": {
    "ok": 3,
    "total": 3,
    "propria": true,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "recreio": {
    "ok": 2,
    "total": 2,
    "propria": true,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "prainha": {
    "ok": 1,
    "total": 1,
    "propria": true,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "grumari": {
    "ok": 1,
    "total": 2,
    "propria": null,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "icarai": {
@@ -106,52 +106,52 @@
    "ok": 0,
    "total": 4,
    "propria": false,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "piratininga": {
    "nota": 9.7,
-   "ok": 0,
+   "ok": 4,
    "total": 4,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "itaipu": {
    "nota": 9.0,
-   "ok": 2,
+   "ok": 3,
    "total": 4,
    "propria": null,
-   "data": "2026-11-26",
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "itacoatiara": {
    "nota": 7.9,
-   "ok": 0,
+   "ok": 2,
    "total": 2,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "joatinga": {
-   "ok": 0,
+   "ok": 1,
    "total": 1,
-   "propria": false,
-   "data": "2026-11-23",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "diabo": {
-   "ok": 0,
+   "ok": 1,
    "total": 1,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   },
   "vidigal": {
-   "ok": 0,
+   "ok": 1,
    "total": 1,
-   "propria": false,
-   "data": "2026-11-26",
+   "propria": true,
+   "data": "2026-12-21",
    "fonte": "portal SEIRHI/INEA"
   }
  },
@@ -162,6 +162,6 @@
  "portalINEA": {
   "url": "https://seirhi.inea.rj.gov.br/publico",
   "coletasAte": null,
-  "lidoEm": "2026-12-14"
+  "lidoEm": "2026-12-24"
  }
 }
