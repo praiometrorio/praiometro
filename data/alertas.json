@@ -1,31 +1,4 @@
 {
-  "2026-12-20": {
-    "praiao": false,
-    "praia": true,
-    "tipo": "manha",
-    "praias": [
-      "Reserva",
-      "Piratininga",
-      "Icaraí",
-      "Itacoatiara",
-      "Camboinhas e Itaipu",
-      "Ipanema",
-      "Copacabana",
-      "Leblon"
-    ],
-    "ids": [
-      "reserva",
-      "piratininga",
-      "icarai",
-      "itacoatiara",
-      "itaipu",
-      "ipanema",
-      "copacabana",
-      "leblon"
-    ],
-    "temp": 33,
-    "vespera": true
-  },
   "2026-12-21": {
     "pre": true,
     "pre_ids": [
@@ -236,7 +209,32 @@
       "flamengo",
       "botafogo",
       "icarai"
-    ]
+    ],
+    "praiao": true,
+    "praia": false,
+    "tipo": "maior",
+    "praias": [
+      "Recreio",
+      "Reserva",
+      "Grumari",
+      "Prainha",
+      "Barra da Tijuca",
+      "São Conrado",
+      "Joatinga",
+      "Ipanema"
+    ],
+    "ids": [
+      "recreio",
+      "reserva",
+      "grumari",
+      "prainha",
+      "barra",
+      "saoconrado",
+      "joatinga",
+      "ipanema"
+    ],
+    "temp": 37,
+    "vespera": true
   },
   "2026-12-26": {
     "pre": true,
@@ -262,6 +260,17 @@
       "flamengo",
       "botafogo",
       "icarai"
+    ]
+  },
+  "2026-12-27": {
+    "pre": true,
+    "pre_ids": [
+      "barra",
+      "recreio",
+      "grumari",
+      "prainha",
+      "reserva",
+      "joatinga"
     ]
   }
 }
