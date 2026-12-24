@@ -1281,7 +1281,16 @@
           if (tt.length >= 3 && kh[ts] != null) h.temperature_2m[kh[ts]] = tt.length % 2 ? tt[(tt.length - 1) / 2] : (tt[tt.length / 2 - 1] + tt[tt.length / 2]) / 2;
         });
         nh.time.forEach((ts, k) => {
-          const xs = MODELOS_NUVEM.map((md) => nuvemQueTapa(nh, md, k)).filter((v) => v != null);
+          // v19.34 (24/12, Ipanema céu limpo e app com "sol com nuvens"): se o próprio modelo prevê o sol passando quase inteiro
+          // (radiação direta ≥ 80% da de céu limpo), a nuvem dele é cirro fino: conta só o quanto ela tapa de verdade
+          const limN = dniLimpo(p.lat, p.lon, ts);
+          const xs = MODELOS_NUVEM.map((md) => {
+            const v = nuvemQueTapa(nh, md, k); if (v == null || !limN) return v;
+            const dn = (nh["direct_normal_irradiance_" + md] || [])[k]; if (dn == null) return v;
+            const r = Math.min(1, dn / limN); if (r < 0.8) return v;
+            const b = (nh["cloud_cover_low_" + md] || [])[k] || 0, m = (nh["cloud_cover_mid_" + md] || [])[k] || 0;
+            return Math.min(v, Math.max(100 * (1 - (1 - b / 100) * (1 - m / 100)), 100 * (1 - r)));
+          }).filter((v) => v != null);
           // se pelo menos 1/3 dos modelos acha que fecha (nuvem ≥ 60%), não dá pra prometer solzão: vira "sol com nuvens"
           const ts2 = MODELOS_NUVEM.map((md) => (nh["cloud_cover_" + md] || [])[k]).filter((v) => v != null);
           if (ts2.length >= 3) nuvemTotal[ts] = media(ts2);
