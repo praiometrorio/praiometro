@@ -230,6 +230,8 @@
     if (x.propria === true) selos.push({ cls: "ok", ic: IC.escudoOk, t: "Água própria", s: bol });
     else if (x.propria === false) selos.push({ cls: "ruim", ic: IC.escudoX, t: "Água imprópria", s: bol });
     else if (x.aguaTotal) selos.push({ cls: "sol", ic: IC.escudo, t: `Própria em ${x.aguaOk} de ${x.aguaTotal} pontos`, s: bol });
+    else if (x.aguaVelha) { const v = x.aguaVelha, dv = v.data.slice(8, 10) + "/" + v.data.slice(5, 7);
+      selos.push({ cls: "neutro", ic: IC.escudo, t: "Aguardando boletim do INEA", s: `Último: ${v.propria === true ? "própria" : v.propria === false ? "imprópria" : "parcial"} em ${dv}` }); }
     else selos.push({ cls: "neutro", ic: IC.escudo, t: "Água", s: "Sem boletim do INEA" });
 
     // (o quadradinho "Onda pra surfar" saiu: o cartão fica com 6, e o surfe tem a tela própria)
@@ -1383,7 +1385,11 @@
           if (s.length) aguaT = media(s);
         }
         if (p.baia && ondas != null) ondas = Math.min(ondas, 0.5);
-        const prop = balneab.praias[p.id];
+        // v19.33: o boletim do INEA vale até 4 dias depois da coleta; depois disso o app mostra "aguardando novo boletim"
+        const propBruto = balneab.praias[p.id];
+        const aguaVencida = !!(propBruto && typeof propBruto === "object" && propBruto.data &&
+          (Date.now() - new Date(propBruto.data + "T12:00:00-03:00").getTime()) / 86400000 > 4);
+        const prop = aguaVencida ? null : propBruto;
         return {
           data,
           temp: temps.length ? Math.round(Math.max(...temps)) : 0,
@@ -1398,6 +1404,7 @@
           porDoSol: (t.daily.sunset[d] || "").slice(11, 16) || "18:30",
           propria: prop && typeof prop === "object" ? prop.propria : prop === true ? true : prop === false ? false : null,
           aguaData: prop && typeof prop === "object" ? prop.data : null,
+          aguaVelha: aguaVencida ? propBruto : null,
           aguaOk: prop && typeof prop === "object" ? prop.ok : null,
           aguaTotal: prop && typeof prop === "object" ? prop.total : null,
           surfe: p.mar == null ? null : (() => {
@@ -3855,10 +3862,10 @@
     if (k === "inea") {
       const x = l.x, dt = x.aguaData ? x.aguaData.slice(8, 10) + "/" + x.aguaData.slice(5, 7) + "/" + x.aguaData.slice(0, 4) : null;
       $("#relTitulo").textContent = "Balneabilidade (INEA)";
-      corpo.innerHTML = `<div class="rel-agora"><b>${x.propria === true ? "Água própria" : x.propria === false ? "Água imprópria" : x.aguaTotal ? `Própria em ${x.aguaOk} de ${x.aguaTotal} pontos` : "Sem boletim"}</b>
-        <span>${dt ? "Coleta de " + dt : ""}</span></div>
+      corpo.innerHTML = `<div class="rel-agora"><b>${x.propria === true ? "Água própria" : x.propria === false ? "Água imprópria" : x.aguaTotal ? `Própria em ${x.aguaOk} de ${x.aguaTotal} pontos` : x.aguaVelha ? "Aguardando novo boletim do INEA" : "Sem boletim"}</b>
+        <span>${dt ? "Coleta de " + dt : x.aguaVelha ? `Último: ${x.aguaVelha.propria === true ? "própria" : x.aguaVelha.propria === false ? "imprópria" : "parcial"} em ${x.aguaVelha.data.slice(8, 10)}/${x.aguaVelha.data.slice(5, 7)}` : ""}</span></div>
         ${x.aguaTotal ? `<div class="rel-pontos">${Array.from({ length: x.aguaTotal }, (_, i) => `<i class="${i < x.aguaOk ? "ok" : "ruim"}">Ponto ${i + 1}: ${i < x.aguaOk ? "próprio" : "impróprio"}</i>`).join("")}</div>` : ""}
-        <ul class="rel-resumo"><li>O INEA coleta a água toda semana e publica o boletim às quintas.</li><li>Depois de chuva forte, a água costuma piorar por até 24 h.</li></ul>
+        <ul class="rel-resumo"><li>O INEA publica o boletim às terças e sextas. O resultado vale no app por até 4 dias depois da coleta.</li><li>Depois de chuva forte, a água costuma piorar por até 24 h.</li></ul>
         <a class="pico-abrir rel-link" href="https://www.inea.rj.gov.br/ar-agua-e-solo/balneabilidade-das-praias/" target="_blank" rel="noopener">Ver boletim no site do INEA ›</a>`;
       sh.hidden = false; document.body.style.overflow = "hidden"; return;
     }
