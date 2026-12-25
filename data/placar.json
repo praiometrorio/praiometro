@@ -11638,6 +11638,30 @@
      "11": {
       "nuvens": 25,
       "est": "sol"
+     },
+     "18": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "17": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "16": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "13": {
+      "nuvens": 25,
+      "est": "sol"
      }
     },
     "previstoAs": "12:38"
@@ -11715,26 +11739,51 @@
       "est": "sol"
      }
     },
-    "visto": {},
+    "visto": {
+     "18": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "17": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "16": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "14": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "13": {
+      "nuvens": 25,
+      "est": "sol"
+     }
+    },
     "previstoAs": "12:38"
    }
   }
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 118,
+   "horas": 130,
    "acertoExato": 42,
-   "acertoSolOuNao": 80,
-   "viesNuvens": 6,
+   "acertoSolOuNao": 82,
+   "viesNuvens": 4,
    "leitura": "sem viés claro"
   },
   "ultimos30dias": {
-   "horas": 630,
+   "horas": 642,
    "acertoExato": 60,
-   "acertoSolOuNao": 85,
+   "acertoSolOuNao": 86,
    "viesNuvens": -1,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-25T12:38"
+ "atualizadoEm": "2026-12-25T18:15"
 }
