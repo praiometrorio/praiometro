@@ -1292,8 +1292,11 @@
             return Math.min(v, Math.max(100 * (1 - (1 - b / 100) * (1 - m / 100)), 100 * (1 - r)));
           }).filter((v) => v != null);
           // se pelo menos 1/3 dos modelos acha que fecha (nuvem ≥ 60%), não dá pra prometer solzão: vira "sol com nuvens"
-          const ts2 = MODELOS_NUVEM.map((md) => (nh["cloud_cover_" + md] || [])[k]).filter((v) => v != null);
-          if (ts2.length >= 3) nuvemTotal[ts] = media(ts2);
+          // v19.35 (26/12, São Conrado sem nenhuma nuvem e app com "sol com nuvens" o dia todo): o "céu limpo" era a MÉDIA dos 9 modelos,
+          // e 2 modelos com cirro (que nem tapava o sol) puxavam a média acima de 10%. Agora vale a MEDIANA (o que a maioria dos modelos diz),
+          // já com o desconto do cirro fino de cima
+          if (xs.length >= 3) { const ord = xs.slice().sort((a, b) => a - b), mi = ord.length >> 1;
+            nuvemTotal[ts] = ord.length % 2 ? ord[mi] : (ord[mi - 1] + ord[mi]) / 2; }
           // regra de 1/3 só para hoje e amanhã (dias mais longe, os modelos sempre discordam; a média já mostra)
           if (xs.length >= 3) nuvemMedia[ts] = ts.slice(0, 10) <= ATE_AMANHA && xs.filter((v) => v >= DUVIDA_NUVEM).length >= xs.length / 3 ? Math.max(media(xs), SOL_ATE) : media(xs);
           // chance de chuva: quantos dos 9 modelos põem chuva de verdade (0,3 mm ou mais) naquela hora
@@ -1465,7 +1468,7 @@
             const n0 = nuvens;
             // igual às horas do cartão: hoje, o que já passou vem do aeroporto
             const ob = d === 0 && hr <= +relogio.format(new Date()).slice(0, 2) ? obsEm(p, data, hr) : null;
-            if (ob) { nuvens = ob.nuvens; tot = Math.max(ob.nuvens, ob.total ?? ob.nuvens); }
+            if (ob) { nuvens = ob.nuvens; const tOb = Math.max(ob.nuvens, ob.total ?? ob.nuvens); tot = tOb <= 25 ? Math.min(tOb, tot) : tOb; }   // v19.35: só "FEW" no aeroporto (nuvenzinha lá longe) não tira o "céu limpo" se os modelos dizem limpo
             if (d === 0 && hr < +relogio.format(new Date()).slice(0, 2)) chuva = chuvaMedida(p, data, hr, chuva, ob); else if (ob) chuva = ob.chuva ? Math.max(chuva, 80) : Math.min(chuva, 20);
             chuva = chuvaRadar(d, hr, chuva);
             let tC = h.temperature_2m[k];
@@ -1487,7 +1490,7 @@
             // hoje, horas que já passaram (e a de agora): usa o que foi observado de verdade no aeroporto
             const ob = d === 0 && hr <= +relogio.format(new Date()).slice(0, 2) ? obsEm(p, data, hr) : null;
             let tot = Math.round(nuvemTotal[h.time[k]] ?? (h.cloud_cover[k] || 0));
-            if (ob) { nuvens = ob.nuvens; tot = Math.max(ob.nuvens, ob.total ?? ob.nuvens); }
+            if (ob) { nuvens = ob.nuvens; const tOb = Math.max(ob.nuvens, ob.total ?? ob.nuvens); tot = tOb <= 25 ? Math.min(tOb, tot) : tOb; }   // v19.35: só "FEW" no aeroporto (nuvenzinha lá longe) não tira o "céu limpo" se os modelos dizem limpo
             if (d === 0 && hr < +relogio.format(new Date()).slice(0, 2)) chuva = chuvaMedida(p, data, hr, chuva, ob); else if (ob) chuva = ob.chuva ? Math.max(chuva, 80) : Math.min(chuva, 20);
             chuva = chuvaRadar(d, hr, chuva);
             let tC = h.temperature_2m[k];
