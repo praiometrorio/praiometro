@@ -12058,6 +12058,22 @@
      "12": {
       "nuvens": 25,
       "est": "sol"
+     },
+     "16": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "13": {
+      "nuvens": 58,
+      "est": "parcial"
      }
     },
     "previstoAs": "12:15"
@@ -12143,6 +12159,22 @@
      "11": {
       "nuvens": 25,
       "est": "sol"
+     },
+     "16": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "13": {
+      "nuvens": 25,
+      "est": "sol"
      }
     },
     "previstoAs": "12:15"
@@ -12151,19 +12183,19 @@
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 93,
-   "acertoExato": 55,
+   "horas": 101,
+   "acertoExato": 51,
    "acertoSolOuNao": 99,
-   "viesNuvens": 7,
+   "viesNuvens": 4,
    "leitura": "sem viés claro"
   },
   "ultimos30dias": {
-   "horas": 606,
-   "acertoExato": 59,
+   "horas": 614,
+   "acertoExato": 58,
    "acertoSolOuNao": 85,
-   "viesNuvens": -1,
+   "viesNuvens": -2,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-27T12:15"
+ "atualizadoEm": "2026-12-27T16:57"
 }
