@@ -12203,23 +12203,255 @@
     },
     "previstoAs": "12:15"
    }
+  },
+  "2026-12-28": {
+   "SBRJ": {
+    "previsto": {
+     "06": {
+      "nuvens": 61,
+      "chuva": 22,
+      "est": "parcial"
+     },
+     "07": {
+      "nuvens": 58,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "08": {
+      "nuvens": 60,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "09": {
+      "nuvens": 57,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "10": {
+      "nuvens": 41,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "11": {
+      "nuvens": 37,
+      "chuva": 0,
+      "est": "sol"
+     },
+     "12": {
+      "nuvens": 42,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "13": {
+      "nuvens": 40,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 40,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 30,
+      "chuva": 0,
+      "est": "sol"
+     },
+     "16": {
+      "nuvens": 34,
+      "chuva": 11,
+      "est": "sol"
+     },
+     "17": {
+      "nuvens": 36,
+      "chuva": 11,
+      "est": "sol"
+     },
+     "18": {
+      "nuvens": 44,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "19": {
+      "nuvens": 48,
+      "chuva": 0,
+      "est": "parcial"
+     }
+    },
+    "visto": {
+     "15": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "13": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "12": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "11": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "10": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "09": {
+      "nuvens": 92,
+      "est": "nublado"
+     },
+     "08": {
+      "nuvens": 90,
+      "est": "nublado"
+     },
+     "07": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "06": {
+      "nuvens": 58,
+      "est": "parcial"
+     }
+    },
+    "previstoAs": "15:53"
+   },
+   "SBJR": {
+    "previsto": {
+     "06": {
+      "nuvens": 75,
+      "chuva": 22,
+      "est": "nublado"
+     },
+     "07": {
+      "nuvens": 67,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "08": {
+      "nuvens": 66,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "09": {
+      "nuvens": 64,
+      "chuva": 11,
+      "est": "parcial"
+     },
+     "10": {
+      "nuvens": 51,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "11": {
+      "nuvens": 40,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "12": {
+      "nuvens": 46,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "13": {
+      "nuvens": 41,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 44,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "15": {
+      "nuvens": 35,
+      "chuva": 0,
+      "est": "sol"
+     },
+     "16": {
+      "nuvens": 32,
+      "chuva": 0,
+      "est": "sol"
+     },
+     "17": {
+      "nuvens": 41,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "18": {
+      "nuvens": 47,
+      "chuva": 0,
+      "est": "parcial"
+     },
+     "19": {
+      "nuvens": 46,
+      "chuva": 0,
+      "est": "parcial"
+     }
+    },
+    "visto": {
+     "15": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "14": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "13": {
+      "nuvens": 25,
+      "est": "sol"
+     },
+     "12": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "11": {
+      "nuvens": 58,
+      "est": "parcial"
+     },
+     "10": {
+      "nuvens": 90,
+      "est": "nublado"
+     },
+     "09": {
+      "nuvens": 90,
+      "est": "nublado"
+     },
+     "08": {
+      "nuvens": 90,
+      "est": "nublado"
+     },
+     "07": {
+      "nuvens": 90,
+      "est": "nublado"
+     }
+    },
+    "previstoAs": "15:53"
+   }
   }
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 107,
-   "acertoExato": 50,
-   "acertoSolOuNao": 99,
-   "viesNuvens": 2,
+   "horas": 106,
+   "acertoExato": 47,
+   "acertoSolOuNao": 93,
+   "viesNuvens": -3,
    "leitura": "sem viés claro"
   },
   "ultimos30dias": {
-   "horas": 620,
-   "acertoExato": 58,
-   "acertoSolOuNao": 85,
+   "horas": 612,
+   "acertoExato": 56,
+   "acertoSolOuNao": 84,
    "viesNuvens": -2,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-27T20:42"
+ "atualizadoEm": "2026-12-28T15:53"
 }
