@@ -1,55 +1,4 @@
 {
-  "2026-12-25": {
-    "pre": true,
-    "pre_ids": [
-      "ipanema",
-      "copacabana",
-      "leblon",
-      "barra",
-      "arpoador",
-      "leme",
-      "recreio",
-      "grumari",
-      "prainha",
-      "saoconrado",
-      "reserva",
-      "vermelha",
-      "itacoatiara",
-      "piratininga",
-      "itaipu",
-      "joatinga",
-      "vidigal",
-      "diabo",
-      "flamengo",
-      "botafogo",
-      "icarai"
-    ],
-    "praiao": true,
-    "praia": false,
-    "tipo": "maior",
-    "praias": [
-      "Recreio",
-      "Reserva",
-      "Grumari",
-      "Prainha",
-      "Barra da Tijuca",
-      "São Conrado",
-      "Joatinga",
-      "Ipanema"
-    ],
-    "ids": [
-      "recreio",
-      "reserva",
-      "grumari",
-      "prainha",
-      "barra",
-      "saoconrado",
-      "joatinga",
-      "ipanema"
-    ],
-    "temp": 37,
-    "vespera": true
-  },
   "2026-12-26": {
     "pre": true,
     "pre_ids": [
@@ -220,7 +169,32 @@
       "flamengo",
       "botafogo",
       "icarai"
-    ]
+    ],
+    "praiao": true,
+    "praia": false,
+    "tipo": "todo",
+    "praias": [
+      "Piratininga",
+      "Icaraí",
+      "Itacoatiara",
+      "Camboinhas e Itaipu",
+      "Ipanema",
+      "Copacabana",
+      "Leblon",
+      "Arpoador"
+    ],
+    "ids": [
+      "piratininga",
+      "icarai",
+      "itacoatiara",
+      "itaipu",
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "arpoador"
+    ],
+    "temp": 38,
+    "vespera": true
   },
   "2026-12-31": {
     "pre": true,
@@ -240,6 +214,29 @@
       "itacoatiara",
       "piratininga",
       "itaipu",
+      "joatinga",
+      "vidigal",
+      "diabo",
+      "flamengo",
+      "botafogo",
+      "icarai"
+    ]
+  },
+  "2027-01-01": {
+    "pre": true,
+    "pre_ids": [
+      "ipanema",
+      "copacabana",
+      "leblon",
+      "barra",
+      "arpoador",
+      "leme",
+      "recreio",
+      "grumari",
+      "prainha",
+      "reserva",
+      "vermelha",
+      "piratininga",
       "joatinga",
       "vidigal",
       "diabo",
