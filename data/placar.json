@@ -13156,6 +13156,30 @@
      "06": {
       "nuvens": 58,
       "est": "parcial"
+     },
+     "19": {
+      "nuvens": 86,
+      "est": "chuva"
+     },
+     "18": {
+      "nuvens": 68,
+      "est": "chuva"
+     },
+     "17": {
+      "nuvens": 68,
+      "est": "chuva"
+     },
+     "16": {
+      "nuvens": 68,
+      "est": "chuva"
+     },
+     "15": {
+      "nuvens": 68,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 68,
+      "est": "parcial"
      }
     },
     "previstoAs": "13:33"
@@ -13261,6 +13285,30 @@
      "07": {
       "nuvens": 25,
       "est": "sol"
+     },
+     "19": {
+      "nuvens": 69,
+      "est": "parcial"
+     },
+     "18": {
+      "nuvens": 86,
+      "est": "nublado"
+     },
+     "17": {
+      "nuvens": 94,
+      "est": "nublado"
+     },
+     "16": {
+      "nuvens": 86,
+      "est": "nublado"
+     },
+     "15": {
+      "nuvens": 44,
+      "est": "parcial"
+     },
+     "14": {
+      "nuvens": 44,
+      "est": "parcial"
      }
     },
     "previstoAs": "13:33"
@@ -13269,19 +13317,19 @@
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 100,
-   "acertoExato": 58,
-   "acertoSolOuNao": 91,
-   "viesNuvens": -17,
+   "horas": 112,
+   "acertoExato": 53,
+   "acertoSolOuNao": 86,
+   "viesNuvens": -18,
    "leitura": "previsão otimista (menos nuvem que o real)"
   },
   "ultimos30dias": {
-   "horas": 573,
-   "acertoExato": 54,
-   "acertoSolOuNao": 83,
+   "horas": 585,
+   "acertoExato": 53,
+   "acertoSolOuNao": 82,
    "viesNuvens": -3,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2027-01-01T13:33"
+ "atualizadoEm": "2027-01-01T19:25"
 }
