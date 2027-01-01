@@ -13041,6 +13041,10 @@
      "17": {
       "nuvens": 25,
       "est": "sol"
+     },
+     "19": {
+      "nuvens": 25,
+      "est": "sol"
      }
     },
     "previstoAs": "13:17"
@@ -13049,19 +13053,19 @@
  },
  "resumo": {
   "ultimos7dias": {
-   "horas": 100,
+   "horas": 101,
    "acertoExato": 60,
    "acertoSolOuNao": 91,
    "viesNuvens": -15,
    "leitura": "previsão otimista (menos nuvem que o real)"
   },
   "ultimos30dias": {
-   "horas": 567,
+   "horas": 568,
    "acertoExato": 55,
    "acertoSolOuNao": 82,
    "viesNuvens": -2,
    "leitura": "sem viés claro"
   }
  },
- "atualizadoEm": "2026-12-31T19:06"
+ "atualizadoEm": "2026-12-31T23:41"
 }
